@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Internship Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>InternshipHub</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#internships">Internships</a>
+        <a href="#applications">My Applications</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Find Your Dream Internship</h1>
+    <p>Explore opportunities and start your professional journey.</p>
+    <a href="#internships" class="btn">Explore Internships</a>
+</section>
+
+<section class="container" id="internships">
+    <h2>Available Internships</h2>
+
+    <div class="search-box">
+        <input type="text" id="searchInput"
+        placeholder="Search internship...">
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Graphic Design">Graphic Design</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Data Science">Data Science</option>
+        </select>
+    </div>
+
+    <div class="internship-list" id="internshipList"></div>
+</section>
+
+<section class="container" id="applications">
+    <h2>My Applications</h2>
+    <div id="applicationList">
+        <p>No applications yet.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 InternshipHub | Student Internship Portal</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
